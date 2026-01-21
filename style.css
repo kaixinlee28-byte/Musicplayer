@@ -1,0 +1,122 @@
+/* Reset */
+* {
+  box-sizing: border-box;
+}
+
+/* Background */
+html, body {
+  width: 100%;
+  height: 100%;
+  margin: 0;
+}
+
+body {
+  background: url("bg.jpg") no-repeat center center fixed;
+  background-size: cover;
+  font-family:'Comic Relief', cursive;
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+/* App container column*/
+.app {
+  width: 320px;
+  padding: 18px;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+
+  background: rgba(98, 157, 220, 0.65);
+  backdrop-filter: blur(8px);
+
+  border-radius: 20px;
+  color: white;
+}
+
+/* Now playing */
+.now-playing {
+  text-align: center;
+  margin-bottom: 12px;
+}
+
+.now-playing h2 {
+  margin: 0;
+  font-size: 16px;
+  font-family: 'Comic Relief', cursive;
+}
+
+/* Playlist */
+.playlist {
+  max-height: 200px;
+  overflow-y: auto;
+  margin-bottom: 12px;
+}
+
+.song {
+  padding: 10px 12px;
+  border-radius: 10px;
+  cursor: pointer;
+}
+
+.song:hover {
+  background: rgba(255, 255, 255, 0.1);
+}
+/*when choosing song list */
+.song.active {
+  background: #3b389a;
+  color: rgb(15, 18, 88);
+}
+
+/* Progress bar */
+.progress-container {
+  width: 100%;
+  height: 6px;
+  background: rgba(255,255,255,0.2);
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+.progress {
+  height: 100%;
+  width: 0%;
+  background: #3a65c4;
+  border-radius: 5px;
+  transition: width 0.2s linear;
+}
+
+.time {
+  display: flex;
+  justify-content: space-between;
+  font-size: 12px;
+  opacity: 0.8;
+}
+
+/* Controls */
+.controls {
+  display: flex;
+  justify-content: space-around;
+  padding-top: 8px;
+}
+
+button {
+  font-size: 22px;
+  border: none;
+  background: none;
+  color: white;
+  cursor: pointer;
+  transition: transform 0.1s ease, color 0.1s ease;
+}
+
+button:active {
+  transform: scale(0.85);
+  color: #351f8f;
+}
+
+/* Hide YouTube player */
+#player {
+  width: 0;
+  height: 0;
+  overflow: hidden;
+}

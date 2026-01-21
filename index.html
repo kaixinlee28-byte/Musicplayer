@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>YouTube Music Player</title>
+  <link rel="stylesheet" href="style.css">
+  <link href="https://fonts.googleapis.com/css2?family=Comic+Relief:wght@400;700&display=swap" rel="stylesheet">"
+</head>
+<body>
+
+<div class="app">
+
+  <!-- Now Playing -->
+  <div class="now-playing">
+    <h2 id="nowTitle">Select a song</h2>
+   
+  </div>
+
+  <!-- Hidden YouTube Player -->
+  <div id="player"></div>
+
+  <!-- Playlist -->
+  <div class="playlist" id="playlist"></div>
+
+  <!-- Progress Bar -->
+  <div class="progress-container" onclick="seek(event)">
+    <div class="progress" id="progress"></div>
+  </div>
+  <div class="time">
+    <span id="current">0:00</span>
+    <span id="duration">0:00</span>
+  </div>
+
+  <!-- Controls -->
+  <div class="controls">
+    <button onclick="prevSong()">⏮</button>
+    <button onclick="playSong()">▶</button>
+    <button onclick="playPause()">⏸</button>
+    <button onclick="nextSong()">⏭</button>
+    <button onclick="shuffleSong()">↳↰</button>
+  </div>
+
+</div>
+
+<script src="https://www.youtube.com/iframe_api"></script>
+<script src="script.js"></script>
+</body>
+</html>

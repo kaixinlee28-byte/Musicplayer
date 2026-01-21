@@ -1,0 +1,6 @@
+// Manual playlist
+{
+const songs = [
+  { title: " Willful", id: "_iJYGxTZbK0" }
+  ];
+}
